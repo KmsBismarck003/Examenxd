@@ -1,0 +1,21 @@
+# SSIS and Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+*.dtsx.vspscc
+*.vssscc
+
+# Data files
+data/entrada/*.csv
+data/procesados/*.csv
+data/procesados/*.zip
+data/errores/*.csv
+
+!data/entrada/.gitkeep
+!data/procesados/.gitkeep
+!data/errores/.gitkeep
+
+# Exclude large output files
+*.log
